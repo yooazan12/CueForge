@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36589554/README.md)
 # CueForge
 
 Offline sound cue editor for short videos. Open CueForge.html directly in desktop Chrome. No installation, accounts, network calls or API keys. Press Space to play the included demo.
